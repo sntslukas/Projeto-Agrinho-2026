@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio - Projeto Agrinho</title>
+    <style>
+        /* Variáveis de Cores Temáticas */
+        :root {
+            --verde-escuro: #1e5128;
+            --verde-agrinho: #4e944f;
+            --verde-claro: #dcf0d7;
+            --amarelo-sol: #ffcc00;
+            --branco: #ffffff;
+            --fonte-titulo: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: var(--verde-claro);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navegação */
+        nav {
+            background-color: var(--verde-escuro);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo { font-weight: bold; font-size: 1.4rem; color: var(--amarelo-sol); }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        /* Seção Principal (Hero) */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                        url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1300&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 { font-size: 3rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .hero p { font-size: 1.2rem; margin: 15px 0; max-width: 700px; }
+
+        /* Conteúdo */
+        .container { padding: 4rem 10%; }
+
+        .secao-titulo {
+            text-align: center;
+            color: var(--verde-escuro);
+            margin-bottom: 3rem;
+            font-size: 2rem;
+            position: relative;
+        }
+
+        .secao-titulo::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--amarelo-sol);
+            margin: 10px auto;
+        }
+
+        /* Cards de Projetos/Atividades */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-bottom: 5px solid var(--verde-agrinho);
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        .card h3 { color: var(--verde-escuro); margin-bottom: 10px; }
+
+        /* Rodapé */
+        footer {
+            background-color: var(--verde-escuro);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            margin-top: 4rem;
+        }
+
+        .badge {
+            background: var(--amarelo-sol);
+            color: var(--verde-escuro);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">☘️ Portfólio Agrinho</div>
+        <div>
+            <a href="#sobre">Sobre</a>
+            <a href="#atividades">Atividades</a>
+            <a href="#contato">Contato</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <span class="badge">Saber e Atuar</span>
+        <h1>Educação e Sustentabilidade</h1>
+        <p>Apresentação das minhas atividades e aprendizados sobre o meio ambiente e a vida no campo.</p>
+    </section>
+
+    <div class="container" id="sobre">
+        <h2 class="secao-titulo">Sobre o Projeto</h2>
+        <div style="background: white; padding: 30px; border-radius: 15px;">
+            <p>O Programa Agrinho é fundamental para conectar o conhecimento da sala de aula com a realidade do campo. Aqui eu deposito minhas pesquisas sobre preservação ambiental, cidadania e tecnologia no agronegócio.</p>
+        </div>
+    </div>
+
+    <div class="container" id="atividades" style="background-color: #fff; max-width: 100%;">
+        <h2 class="secao-titulo">Minhas Atividades</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="badge">Redação</div>
+                <h3>Preservação das Nascentes</h3>
+                <p>Pesquisa detalhada sobre como manter a água limpa nas propriedades rurais da nossa região.</p>
+            </div>
+            <div class="card">
+                <div class="badge">Desenho</div>
+                <h3>O Campo Sustentável</h3>
+                <p>Representação artística da integração entre tecnologia e natureza no dia a dia do agricultor.</p>
+            </div>
+            <div class="card">
+                <div class="badge">Pesquisa</div>
+                <h3>Horta Escolar</h3>
+                <p>Diário de bordo sobre o plantio de hortaliças orgânicas e o ciclo dos alimentos.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contato">
+        <h3>🌱 "Saber e atuar para preservar o mundo"</h3>
+        <p style="margin: 15px 0;">Nome do Estudante | Escola Municipal / Estadual</p>
+        <p>2026 - Ano de Aprendizado</p>
+    </footer>
+
+</body>
+</html>

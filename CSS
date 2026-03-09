@@ -1,0 +1,152 @@
+/* Configurações de Cores e Fontes - Tema Agrinho */
+:root {
+    --verde-principal: #2d6a4f;    /* Verde floresta */
+    --verde-medio: #40916c;        /* Verde grama */
+    --verde-claro: #d8f3dc;         /* Fundo suave */
+    --amarelo-agrinho: #ffca3a;    /* Amarelo do sol/mascote */
+    --marrom-terra: #6d4c41;       /* Cor da terra */
+    --branco: #ffffff;
+    --sombra: rgba(0, 0, 0, 0.1);
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: var(--verde-claro);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Menu de Navegação */
+nav {
+    background-color: var(--verde-principal);
+    padding: 1.2rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px var(--sombra);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--amarelo-agrinho);
+}
+
+nav a {
+    color: var(--branco);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--amarelo-agrinho);
+}
+
+/* Seção de Destaque (Hero) */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url('https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=1470&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* Cards de Atividades */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.titulo-secao {
+    text-align: center;
+    color: var(--marrom-terra);
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.grid-atividades {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: var(--branco);
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 6px 12px var(--sombra);
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    border-color: var(--verde-medio);
+    transform: translateY(-8px);
+}
+
+.card .icone {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: var(--verde-principal);
+    margin-bottom: 10px;
+}
+
+/* Botão Estilizado */
+.btn-agrinho {
+    display: inline-block;
+    background-color: var(--amarelo-agrinho);
+    color: var(--marrom-terra);
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: background 0.3s;
+}
+
+.btn-agrinho:hover {
+    background-color: #f1b51a;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--verde-principal);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+
+/* Responsividade para Celular */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2rem; }
+    nav { flex-direction: column; gap: 10px; }
+}
